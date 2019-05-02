@@ -1,1 +1,1 @@
-Overall design of FuncStack
+The overall design of FuncStack
